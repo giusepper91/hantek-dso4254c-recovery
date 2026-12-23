@@ -1,0 +1,7 @@
+# Never commit firmware, serial numbers or calibration data
+*.bin
+*.tbz
+*.tar.bz
+*.log
+output/
+__pycache__/
